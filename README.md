@@ -4,6 +4,10 @@ A personal portfolio with a fixed profile rail, an animated contour background, 
 
 Stack: Vite 6, React 19, TypeScript, plain CSS custom properties, Three.js, GSAP, Lenis, React Router 7, Phosphor icons, Poppins.
 
+## Languages & Tools
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-222222?style=for-the-badge&logo=threedotjs&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-263600?style=for-the-badge&logo=gsap&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+
 ## What it looks like
 
 Straight from this repo, placeholders and all.
